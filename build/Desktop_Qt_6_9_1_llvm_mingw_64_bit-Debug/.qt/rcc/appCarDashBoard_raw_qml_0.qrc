@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/qt/qml/CarDashBoard/">
+    <file alias="Main.qml">C:/Users/Dell/Documents/CarDashBoard/Main.qml</file>
+    <file alias="Speedometer.qml">C:/Users/Dell/Documents/CarDashBoard/Speedometer.qml</file>
+    <file alias="FuelGauge.qml">C:/Users/Dell/Documents/CarDashBoard/FuelGauge.qml</file>
+    <file alias="TemperatureGauge.qml">C:/Users/Dell/Documents/CarDashBoard/TemperatureGauge.qml</file>
+  </qresource>
+</RCC>
+

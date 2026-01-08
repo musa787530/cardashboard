@@ -1,0 +1,8 @@
+module CarDashBoard
+typeinfo appCarDashBoard.qmltypes
+prefer :/qt/qml/CarDashBoard/
+Main 1.0 Main.qml
+Speedometer 1.0 Speedometer.qml
+FuelGauge 1.0 FuelGauge.qml
+TemperatureGauge 1.0 TemperatureGauge.qml
+

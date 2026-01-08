@@ -1,0 +1,13 @@
+--bare
+-I
+C:/Users/Dell/Documents/CarDashBoard/build/Desktop_Qt_6_9_1_llvm_mingw_64_bit-Debug
+-I
+C:/Qt/6.9.1/llvm-mingw_64/qml
+--resource
+C:/Users/Dell/Documents/CarDashBoard/build/Desktop_Qt_6_9_1_llvm_mingw_64_bit-Debug/.qt/rcc/qmake_CarDashBoard.qrc
+--resource
+C:/Users/Dell/Documents/CarDashBoard/build/Desktop_Qt_6_9_1_llvm_mingw_64_bit-Debug/.qt/rcc/appCarDashBoard_raw_qml_0.qrc
+C:/Users/Dell/Documents/CarDashBoard/Main.qml
+C:/Users/Dell/Documents/CarDashBoard/Speedometer.qml
+C:/Users/Dell/Documents/CarDashBoard/FuelGauge.qml
+C:/Users/Dell/Documents/CarDashBoard/TemperatureGauge.qml

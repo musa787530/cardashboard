@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/CarDashBoard">
+    <file alias="qmldir">C:/Users/Dell/Documents/CarDashBoard/build/Desktop_Qt_6_9_1_llvm_mingw_64_bit-Debug/CarDashBoard/qmldir</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,8 @@
+--resource
+C:/Users/Dell/Documents/CarDashBoard/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/.qt/rcc/qmake_CarDashBoard.qrc
+--resource
+C:/Users/Dell/Documents/CarDashBoard/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/.qt/rcc/appCarDashBoard_raw_qml_0.qrc
+/qt/qml/CarDashBoard/Main.qml
+/qt/qml/CarDashBoard/Speedometer.qml
+/qt/qml/CarDashBoard/FuelGauge.qml
+/qt/qml/CarDashBoard/TemperatureGauge.qml

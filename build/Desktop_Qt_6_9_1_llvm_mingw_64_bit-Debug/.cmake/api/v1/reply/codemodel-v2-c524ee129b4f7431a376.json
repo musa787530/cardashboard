@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-63e2414b182cb11eff8c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "CarDashBoard",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-707f4d5ed0da5de3d99f.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-db5558409fb105857a63.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-78134c898080bd33cf17.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-44f423e31d139bcd6472.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-6027abe6966d23eb5d73.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCarDashBoard::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCarDashBoard-Debug-43f59c63b64ee75fc4f4.json",
+					"name" : "appCarDashBoard",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCarDashBoard_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCarDashBoard_autogen-Debug-a7c1e3e013a78ae09957.json",
+					"name" : "appCarDashBoard_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCarDashBoard_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCarDashBoard_autogen_timestamp_deps-Debug-0ba95704b88c2a46594c.json",
+					"name" : "appCarDashBoard_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCarDashBoard_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCarDashBoard_copy_qml-Debug-a19dea87c79a4fb95ccf.json",
+					"name" : "appCarDashBoard_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCarDashBoard_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCarDashBoard_copy_res-Debug-3145e9d9d8b45272c789.json",
+					"name" : "appCarDashBoard_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCarDashBoard_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCarDashBoard_qmlimportscan-Debug-c1dd4177338f67e16acf.json",
+					"name" : "appCarDashBoard_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCarDashBoard_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCarDashBoard_qmllint-Debug-3d136cccf97432878fe0.json",
+					"name" : "appCarDashBoard_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCarDashBoard_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCarDashBoard_qmllint_json-Debug-62c4fac62a8be2d8c016.json",
+					"name" : "appCarDashBoard_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCarDashBoard_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCarDashBoard_qmllint_module-Debug-cfb25a7bc8f34ccf321e.json",
+					"name" : "appCarDashBoard_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCarDashBoard_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCarDashBoard_qmltyperegistration-Debug-a02a24d51f75fcf4ff77.json",
+					"name" : "appCarDashBoard_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appCarDashBoard_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appCarDashBoard_aotstats_target-Debug-1ed08510eea34a90d0bd.json",
+					"name" : "module_appCarDashBoard_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Dell/Documents/CarDashBoard/build/Desktop_Qt_6_9_1_llvm_mingw_64_bit-Debug",
+		"source" : "C:/Users/Dell/Documents/CarDashBoard"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
